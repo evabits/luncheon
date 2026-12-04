@@ -12,26 +12,29 @@
     "seed": "bun scripts/seed.ts"
   },
   "dependencies": {
-    "@auth/drizzle-adapter": "^1.11.1",
-    "@neondatabase/serverless": "^1.0.2",
-    "@vercel/blob": "^2.3.1",
+    "@auth/drizzle-adapter": "^1.11.3",
+    "@neondatabase/serverless": "^1.2.2",
+    "@vercel/blob": "^2.9.0",
     "bcryptjs": "^3.0.3",
-    "drizzle-kit": "^0.31.10",
-    "drizzle-orm": "^0.45.1",
-    "next": "16.2.0",
-    "next-auth": "^5.0.0-beta.30",
+    "drizzle-kit": "^0.31.11",
+    "drizzle-orm": "^0.45.4",
+    "next": "16.5.0",
+    "next-auth": "^5.0.0-beta.32",
     "qrcode": "^1.5.4",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/bun": "^1.4.0",
-    "@types/node": "^20",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/bun": "^1.4.5",
+    "@types/node": "^20.19.43",
     "@types/qrcode": "^1.5.6",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "tailwindcss": "^4",
-    "typescript": "^5"
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "zod": "^4.6.7"
   }
 }
